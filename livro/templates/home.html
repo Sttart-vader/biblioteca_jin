@@ -1,0 +1,78 @@
+{% extends 'base.html'%}
+{% load static%}
+{% block 'head'%}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblioteca Jin</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/style2.css' %}">
+{% endblock %}
+{% block 'body'%}
+  <aside id="sidebar">
+    <span class="sidebar-item"><div class="icon"></div></span>
+    <span class="sidebar-item"><img src="{% static 'images/icons/book.svg' %}"></span>
+    <span class="sidebar-item"><img src="{% static 'images/icons/house-door.svg' %}"></span>
+    <span class="sidebar-item"><img src="{% static 'images/icons/journal-check.svg' %}"></span>
+    <span class="sidebar-item"><img src="{% static 'images/icons/person-circle.svg' %}"></span>
+    <span class="sidebar-item"><img src="{% static 'images/icons/bookmark-star.svg' %}"></span>
+    
+  </aside>
+  
+  <main>
+    <header>
+      <div class="header-left">
+        <h2>Biblioteca Jin</h2>
+        <p>Segunda, 20 de Maio de 2025</p>
+      </div>
+      <div class="header-right">
+        <div class="search-bar">
+          <input type="text" placeholder="Buscar livro, autor...">
+        </div>
+      </div>
+    </header>
+    <div class="categories">
+      <button class="active">Ficção</button>
+      <button>Não-Ficção</button>
+      <button>Fantasia</button>
+      <button>Biografias</button>
+      <button>Ciência</button>
+    </div>
+    <div class="book-grid">
+      <div class="book" onclick="showDetails('hobbit')">
+        <img src="https://m.media-amazon.com/images/I/81OtwkiU5YL.jpg" alt="O Hobbit">
+        <h4>O Hobbit</h4>
+        <p>J.R.R. Tolkien</p>
+      </div>
+      <div class="book" onclick="showDetails('1984')">
+        <img src="https://m.media-amazon.com/images/I/71kxa1-0mfL.jpg" alt="1984">
+        <h4>1984</h4>
+        <p>George Orwell</p>
+      </div>
+      <div class="book" onclick="showDetails('it')">
+        <img src="https://m.media-amazon.com/images/I/81WcnNQ-TBL.jpg" alt="It">
+        <h4>It: A Coisa</h4>
+        <p>Stephen King</p>
+      </div>
+      <div class="book" onclick="showDetails('harry')">
+        <img src="https://m.media-amazon.com/images/I/81iqZ2HHD-L.jpg" alt="Harry Potter">
+        <h4>Harry Potter</h4>
+        <p>J.K. Rowling</p>
+        </div>
+
+      <div class="book" onclick="showDetails('duna')">
+        <img src="https://m.media-amazon.com/images/I/91A3tM2MH+L.jpg" alt="Duna">
+        <h4>Duna</h4>
+        <p>Frank Herbert</p>
+      </div>
+
+    </div>
+  </main>
+  <div class="details">
+    <h3>Detalhes do Livro</h3>
+    <div id="bookDetails">
+      <p>Selecione um livro para ver os detalhes.</p>
+    </div>
+  </div>
+  <script src="{% static 'js/script.js' %}"></script>
+{% endblock %}

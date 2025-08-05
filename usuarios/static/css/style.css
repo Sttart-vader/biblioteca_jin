@@ -1,0 +1,68 @@
+:root{
+  --bg-color: #2c9b2a;
+  --gradient: linear-gradient(90deg, rgba(44, 155, 42, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(204, 209, 65, 1) 76%, rgb(180, 148, 51) 100%);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background: var(--bg-color);
+  background: var(--gradient);
+}
+
+.container{
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container form{
+  background-color: #f8f8f8;
+  padding: 1.5rem;
+  border-radius: 0.3rem;
+  width: 29rem;
+  display: grid;
+  justify-content: center;
+}
+.container .caixa{
+  padding-top: 0.8rem;
+  width: 19rem;
+
+}
+.container h2{
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+.container .caixa label{
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  color: #000000;
+}
+.container .caixa input{
+  height: 30px;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #979797;
+  color: #000000;
+  
+}
+.container button{
+  padding: 0.5rem 2rem;
+  width: 100%;
+  border-radius: 6px;
+  border: none;
+
+  font-weight: bold;
+  color: #f8f8f8;
+  background: var(--bg-color);
+  background: var(--gradient);
+}
+.container button:hover{
+  opacity: 0.8;
+}
+.btn_cadastro{
+  padding-top: 2rem;
+}
